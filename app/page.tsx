@@ -82,8 +82,32 @@ const approachItems = [
   },
 ];
 
+const faqs = [
+  {
+    q: "Is Capital Gains Research a SEBI Registered entity?",
+    a: "Yes. Capital Gains Research is a registered Research Analyst with the Securities and Exchange Board of India (SEBI Registration No.: INH000030986, Individual category), operating in strict compliance with SEBI (Research Analysts) Regulations, 2014.",
+  },
+  {
+    q: "What kind of market research and educational content do you share?",
+    a: "We share simplified Indian stock market updates, company quarterly earnings releases, corporate announcements, primary market (IPO) prospectus breakdowns, and technical analysis education including price action, chart patterns, and technical indicators.",
+  },
+  {
+    q: "Do you offer stock market learning in Telugu and English?",
+    a: "Yes. We cater to diverse market participants across India by delivering educational breakdowns in both English and Telugu to make financial knowledge simple, transparent, and accessible.",
+  },
+  {
+    q: "Is there any cost to join the official Telegram channel?",
+    a: "No. You can join the official Capital Gains Research Telegram channel for free using the verified links on this portal to access published educational research and market updates.",
+  },
+  {
+    q: "Does SEBI registration ensure guaranteed returns or trading profits?",
+    a: "No. SEBI registration does not guarantee performance or assure investor returns. All investments in securities markets are subject to market risks. Our focus is strictly on educational research and market awareness.",
+  },
+];
+
 export default function CapitalGainsLandingPage() {
   const [copied, setCopied] = useState(false);
+  const [openFaq, setOpenFaq] = useState<number | null>(0);
 
   // Outbound tracking helper for Meta Pixel
   const handleTelegramClick = () => {
@@ -623,6 +647,67 @@ export default function CapitalGainsLandingPage() {
 
           <div className="mt-4 text-[11px] sm:text-xs text-emerald-200/70">
             Free Educational Content • No Unsolicited Spam • Direct Market Insights
+          </div>
+        </div>
+      </section>
+
+      {/* 6.5. FREQUENTLY ASKED QUESTIONS (SEO / GEO / AEO / AXO) */}
+      <section id="faq" className="py-6 sm:py-10 bg-[#F8FAF8] border-t border-gray-200">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-6">
+            <span className="text-[11px] font-bold uppercase tracking-widest text-[#0E441F] bg-[#E7F3E9] px-2.5 py-0.5 rounded-full">
+              Frequently Asked Questions
+            </span>
+            <h2 className="text-xl sm:text-3xl font-extrabold text-gray-950 mt-2">
+              Everything You Need to Know
+            </h2>
+            <p className="text-xs sm:text-sm text-gray-600 mt-1 max-w-xl mx-auto">
+              Direct, transparent answers regarding our SEBI credentials, market research topics, and official Telegram channels.
+            </p>
+          </div>
+
+          <div className="space-y-3 mb-6">
+            {faqs.map((faq, idx) => {
+              const isOpen = openFaq === idx;
+              return (
+                <div
+                  key={idx}
+                  className="border border-gray-200 bg-white rounded-xl overflow-hidden shadow-2xs transition-colors"
+                >
+                  <button
+                    onClick={() => setOpenFaq(isOpen ? null : idx)}
+                    className="w-full text-left p-4 sm:p-5 flex items-center justify-between gap-4 font-bold text-sm sm:text-base text-gray-950 hover:text-[#0E441F] transition-colors cursor-pointer"
+                    aria-expanded={isOpen}
+                  >
+                    <span>{faq.q}</span>
+                    <span className="shrink-0 w-6 h-6 rounded-full bg-[#E7F3E9] flex items-center justify-center text-[#0E441F] text-sm">
+                      {isOpen ? "−" : "+"}
+                    </span>
+                  </button>
+                  {isOpen && (
+                    <div className="px-4 pb-4 sm:px-5 sm:pb-5 text-xs sm:text-sm text-gray-600 leading-relaxed border-t border-gray-100 pt-3">
+                      {faq.a}
+                    </div>
+                  )}
+                </div>
+              );
+            })}
+          </div>
+
+          {/* FAQ Section CTA */}
+          <div className="text-center">
+            <a
+              href={TELEGRAM_LINK}
+              onClick={handleTelegramClick}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 bg-[#0E441F] hover:bg-[#166A31] text-white text-xs sm:text-sm font-bold px-6 py-2.5 rounded-xl shadow-sm hover:shadow transition-all cursor-pointer"
+            >
+              <svg className="w-4 h-4 fill-white" viewBox="0 0 24 24">
+                <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.3-.6.3l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.121l-6.871 4.326-2.962-.924c-.643-.204-.657-.643.136-.953l11.57-4.458c.538-.196 1.006.128.832.96z" />
+              </svg>
+              <span>JOIN TELEGRAM FOR DAILY UPDATES</span>
+            </a>
           </div>
         </div>
       </section>

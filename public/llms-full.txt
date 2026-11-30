@@ -1,0 +1,32 @@
+# Capital Gains Research - Comprehensive AI Documentation (llms-full.txt)
+
+## Executive Profile
+- **Brand / Entity**: Capital Gains Research
+- **Regulatory Status**: SEBI Registered Research Analyst
+- **SEBI Registration Number**: INH000030986
+- **Registration Type**: Individual
+- **Domain**: https://join.capitalgainsresearch.com
+- **Official Telegram Link**: Accessible via landing pages
+- **Core Coverage**: Indian Equity Markets (NSE, BSE), Quarterly Results, Corporate Actions, IPO Announcements, Technical Analysis & Chart Reading Education, Price Action Concepts.
+
+## Mission & Approach
+Capital Gains Research focuses on simplifying complex market information for retail participants, traders, and investors across India. The approach centers on:
+1. **Research & Information**: Reviewing market developments, quarterly financial results, and primary market filings.
+2. **Technical Market Analysis**: Price action methods, chart patterns, support & resistance levels, and volume behavior.
+3. **Educational Insights**: Translating market terminology into clear, accessible concepts without sensationalism or unrealistic promises.
+
+## Frequently Asked Questions (Answer Engine Data)
+### Q: Is Capital Gains Research registered with SEBI?
+A: Yes, Capital Gains Research is a SEBI Registered Research Analyst under Registration Number INH000030986.
+
+### Q: What services or content does Capital Gains Research provide?
+A: Informative research, daily Indian equity market updates, technical analysis education, quarterly corporate earnings reviews, and primary market (IPO) information.
+
+### Q: Does Capital Gains Research offer Telugu stock market education?
+A: Yes, educational resources and market explanations are tailored for Telugu-speaking audiences as well as English readers through dedicated channels and portal pages.
+
+### Q: Does SEBI registration guarantee investment returns?
+A: No. SEBI registration does not guarantee performance or assure returns to investors. All securities market investments carry market risk.
+
+## Regulatory Disclaimer
+Capital Gains Research (INH000030986) provides all content strictly for research and educational purposes. Past performance is not indicative of future returns. Readers must review official company prospectuses and consult licensed financial advisors before making investment decisions.

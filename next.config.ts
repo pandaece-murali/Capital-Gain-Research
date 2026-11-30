@@ -8,12 +8,16 @@ const nextConfig: NextConfig = {
   async rewrites() {
     return [
       {
+        source: "/join",
+        destination: "/telugu-stock-market-learning",
+      },
+      {
         source: "/channel",
-        destination: "/join",
+        destination: "/telugu-stock-market-learning",
       },
       {
         source: "/telegram",
-        destination: "/join",
+        destination: "/telugu-stock-market-learning",
       },
     ];
   },
