@@ -5,6 +5,18 @@ const nextConfig: NextConfig = {
   experimental: {
     agentFeedback: true,
   },
+  async rewrites() {
+    return [
+      {
+        source: "/channel",
+        destination: "/join",
+      },
+      {
+        source: "/telegram",
+        destination: "/join",
+      },
+    ];
+  },
 };
 
 export default nextConfig;
