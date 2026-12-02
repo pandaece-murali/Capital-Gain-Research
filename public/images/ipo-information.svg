@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#092C14"/>
+      <stop offset="100%" stop-color="#124E26"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="400" fill="url(#bg3)"/>
+  <circle cx="620" cy="110" r="140" fill="#22C55E" opacity="0.08"/>
+  <rect x="210" y="55" width="380" height="290" rx="18" fill="#0B3619" stroke="#22C55E" stroke-opacity="0.4" stroke-width="2"/>
+  <rect x="245" y="88" width="120" height="26" rx="13" fill="#22C55E"/>
+  <text x="305" y="105" font-family="sans-serif" font-size="12" font-weight="800" fill="#092C14" text-anchor="middle">PRIMARY MARKET</text>
+  <text x="245" y="150" font-family="sans-serif" font-size="28" font-weight="800" fill="#FFFFFF">IPO Prospectus</text>
+  <rect x="245" y="175" width="310" height="10" rx="5" fill="#166A31"/>
+  <rect x="245" y="198" width="250" height="10" rx="5" fill="#166A31"/>
+  <rect x="245" y="221" width="280" height="10" rx="5" fill="#166A31"/>
+  <g transform="translate(245, 255)">
+    <rect x="0" y="0" width="95" height="54" rx="10" fill="#166A31" stroke="#22C55E" stroke-opacity="0.4"/>
+    <text x="47" y="24" font-family="sans-serif" font-size="11" fill="#A7F3D0" text-anchor="middle">ISSUE</text>
+    <text x="47" y="42" font-family="sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">DETAILS</text>
+    <rect x="108" y="0" width="95" height="54" rx="10" fill="#166A31" stroke="#22C55E" stroke-opacity="0.4"/>
+    <text x="155" y="24" font-family="sans-serif" font-size="11" fill="#A7F3D0" text-anchor="middle">PRICE</text>
+    <text x="155" y="42" font-family="sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">BAND</text>
+    <rect x="216" y="0" width="95" height="54" rx="10" fill="#166A31" stroke="#22C55E" stroke-opacity="0.4"/>
+    <text x="263" y="24" font-family="sans-serif" font-size="11" fill="#A7F3D0" text-anchor="middle">DATES</text>
+    <text x="263" y="42" font-family="sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">LISTING</text>
+  </g>
+</svg>

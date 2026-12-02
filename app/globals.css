@@ -24,15 +24,15 @@ html {
   scroll-behavior: smooth;
 }
 
-/* Telegram CTA Gradient Style */
+/* Brand CTA Gradient Style (Forest Green) */
 .telegram-cta {
-  background-color: #229ED9;
-  background-image: linear-gradient(270deg, rgba(100, 181, 239, 0) 48.44%, #64b5ef 75.52%, rgba(100, 181, 239, 0) 100%);
+  background-color: #0E441F;
+  background-image: linear-gradient(135deg, #0E441F 0%, #166A31 55%, #0E441F 100%);
   color: #ffffff;
-  border: 1px solid rgba(100, 181, 239, 0.45);
+  border: 1px solid rgba(34, 197, 94, 0.35);
 }
 
 .telegram-cta:hover {
-  background-color: #1A8CC4;
-  background-image: linear-gradient(270deg, rgba(100, 181, 239, 0) 48.44%, #64b5ef 75.52%, rgba(100, 181, 239, 0) 100%);
+  background-color: #166A31;
+  background-image: linear-gradient(135deg, #166A31 0%, #1E8240 55%, #166A31 100%);
 }

@@ -15,7 +15,7 @@ const coverageItems = [
     title: "Indian Stock Market Updates",
     desc: "Follow important developments, market news and updates related to Indian equity markets.",
     footer: "Regular Telegram Updates",
-    img: "https://images.openai.com/static-rsc-4/Lt7LeQUaNbi7NY6om_7xJ-ljtwF93XyDBX7ZdVCPnecYHl2JDKvFsAODkw8ZEWTjl3YR_dYjZ1PvUnQj_GRlKgE9aChTA3B5sx9NOgGjzvRFJ-Na2F09J0YbUTu4hIcQPdadJa1UxMNumfP7W3ZQAgbDkj0AG8gF78V4E8D9f7hrUFA2lpYAN0iH_C_CjU0r?purpose=inline",
+    img: "/images/market-updates.svg",
     alt: "Indian Stock Market Updates",
   },
   {
@@ -23,7 +23,7 @@ const coverageItems = [
     title: "Company Earnings & Announcements",
     desc: "Explore quarterly results, corporate announcements and company-related financial developments.",
     footer: "Quarterly & Financial Analysis",
-    img: "https://images.openai.com/static-rsc-4/0tdWYgOliXtg9KhwlbhEgwtQ4gE4d3y5VENyGnECwuk_1EzWa0hSmajfFhYcgDVWz1U3LGSLpgN3SFCAJq_CBSp5Xbq_fKbeU1HGV6f0DB-RI00qd6uN6r0lDcVzfgW6x49ZMBBUXAG-ZdtDpA3AooQ-3XzM8iFsTwbzQNauFYc?purpose=inline",
+    img: "/images/company-earnings.svg",
     alt: "Company Earnings and Announcements",
   },
   {
@@ -31,7 +31,7 @@ const coverageItems = [
     title: "IPO Information",
     desc: "Understand IPO announcements, company information and developments in the primary market.",
     footer: "Prospectus & Issue Details",
-    img: "https://images.openai.com/static-rsc-4/ZGVOE87HdsM1WDU3wwSRRRtCxuNDcaA8zT_Ssr-xq_iSVOuaishBa61UHSGmOJZBpmPzzf3KIp87TSgXz5-xKdqK8oPqhCB4oHdMjG05XCc4utJfcgZ0mAe4Ir-3N65p2x9RHYeWs9gmNs0NI_TfP0wxw6iWRe6avcgOelMlsWE?purpose=inline",
+    img: "/images/ipo-information.svg",
     alt: "IPO Information and Prospectus",
   },
   {
@@ -39,7 +39,7 @@ const coverageItems = [
     title: "Technical Analysis Education",
     desc: "Explore price action, chart-reading methods, technical indicators and market analysis concepts.",
     footer: "Educational Insights",
-    img: "https://images.openai.com/static-rsc-4/jrBsBTESip75aWHOMaudrhwIihigizF56hfNv7CRCEQhZNF2m4w3_UqEHaCkKyEhVGPs6kdf8w6htwH95snzXDVBzOwbZ6BmnwYUs-M3JnhhefcKCGAAff0YTQ-Pe-dXs-KGlPobLz5yY2Gi0510lzfhkP28XOWwrEyiSId-Npk?purpose=inline",
+    img: "/images/technical-analysis.svg",
     alt: "Technical Analysis and Chart Education",
   },
   {
@@ -47,7 +47,7 @@ const coverageItems = [
     title: "Market Learning",
     desc: "Learn about financial market terminology, concepts and research-related topics through simplified explanations.",
     footer: "Simplified Explanations",
-    img: "https://images.openai.com/static-rsc-4/DLmh9IVGFLBcYBToUK09Hov49PDu8qtLZIYMpOp99kmrqitDKeitmcUvKwqQKzMAviAWHhvE4dDXQtQ-Amllx1Sx-KE0duIFtjXg-fMYHwrPTkwuISeFBeqUXLRPskO5YQe2J0QNJ8q1hzg_JisiYH-LQjbDzh0uBQPAw84r-08?purpose=inline",
+    img: "/images/market-learning.svg",
     alt: "Market Learning and Financial Education",
   },
 ];
@@ -214,7 +214,7 @@ export default function CapitalGainsLandingPage() {
               className="inline-flex items-center gap-2 telegram-cta text-white text-xs sm:text-sm font-bold px-4 sm:px-5 py-2 rounded-xl transition-all shadow-sm hover:shadow active:scale-95 cursor-pointer"
             >
               <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24">
-                <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.3-.6.3l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.121l-6.871 4.326-2.962-.924c-.643-.204-.657-.643.136-.953l11.57-4.458c.538-.196 1.006.128.832.96z" />
+                <path fillRule="evenodd" clipRule="evenodd" d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25zm4.28 10.28a.75.75 0 000-1.06l-3-3a.75.75 0 10-1.06 1.06l1.72 1.72H8.25a.75.75 0 000 1.5h5.69l-1.72 1.72a.75.75 0 101.06 1.06l3-3z" />
               </svg>
               <span>Join Free Telegram Group</span>
             </a>
@@ -269,7 +269,7 @@ export default function CapitalGainsLandingPage() {
                 className="w-5 h-5 fill-white group-hover:scale-110 transition-transform"
                 viewBox="0 0 24 24"
               >
-                <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.3-.6.3l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.121l-6.871 4.326-2.962-.924c-.643-.204-.657-.643.136-.953l11.57-4.458c.538-.196 1.006.128.832.96z" />
+                <path fillRule="evenodd" clipRule="evenodd" d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25zm4.28 10.28a.75.75 0 000-1.06l-3-3a.75.75 0 10-1.06 1.06l1.72 1.72H8.25a.75.75 0 000 1.5h5.69l-1.72 1.72a.75.75 0 101.06 1.06l3-3z" />
               </svg>
               <span>JOIN FREE TELEGRAM GROUP</span>
               <svg
@@ -383,7 +383,7 @@ export default function CapitalGainsLandingPage() {
                 className="inline-flex items-center gap-2 telegram-cta text-white text-xs sm:text-sm font-bold px-5 py-2.5 rounded-xl shadow-sm hover:shadow transition-all cursor-pointer"
               >
                 <svg className="w-3.5 h-3.5 fill-white" viewBox="0 0 24 24">
-                  <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.3-.6.3l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.121l-6.871 4.326-2.962-.924c-.643-.204-.657-.643.136-.953l11.57-4.458c.538-.196 1.006.128.832.96z" />
+                  <path fillRule="evenodd" clipRule="evenodd" d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25zm4.28 10.28a.75.75 0 000-1.06l-3-3a.75.75 0 10-1.06 1.06l1.72 1.72H8.25a.75.75 0 000 1.5h5.69l-1.72 1.72a.75.75 0 101.06 1.06l3-3z" />
                 </svg>
                 <span>JOIN FREE TELEGRAM GROUP</span>
                 <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -470,7 +470,7 @@ export default function CapitalGainsLandingPage() {
               className="inline-flex items-center gap-2.5 telegram-cta text-white text-xs sm:text-sm font-bold px-6 py-3 rounded-xl shadow-sm hover:shadow transition-all cursor-pointer"
             >
               <svg className="w-4 h-4 fill-white" viewBox="0 0 24 24">
-                <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.3-.6.3l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.121l-6.871 4.326-2.962-.924c-.643-.204-.657-.643.136-.953l11.57-4.458c.538-.196 1.006.128.832.96z" />
+                <path fillRule="evenodd" clipRule="evenodd" d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25zm4.28 10.28a.75.75 0 000-1.06l-3-3a.75.75 0 10-1.06 1.06l1.72 1.72H8.25a.75.75 0 000 1.5h5.69l-1.72 1.72a.75.75 0 101.06 1.06l3-3z" />
               </svg>
               <span>JOIN FREE TELEGRAM GROUP FOR ALL UPDATES</span>
             </a>
@@ -526,7 +526,7 @@ export default function CapitalGainsLandingPage() {
               className="inline-flex items-center gap-2.5 telegram-cta text-white text-xs sm:text-sm font-bold px-6 py-3 rounded-xl shadow-sm hover:shadow transition-all active:scale-98 cursor-pointer"
             >
               <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24">
-                <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.3-.6.3l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.121l-6.871 4.326-2.962-.924c-.643-.204-.657-.643.136-.953l11.57-4.458c.538-.196 1.006.128.832.96z" />
+                <path fillRule="evenodd" clipRule="evenodd" d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25zm4.28 10.28a.75.75 0 000-1.06l-3-3a.75.75 0 10-1.06 1.06l1.72 1.72H8.25a.75.75 0 000 1.5h5.69l-1.72 1.72a.75.75 0 101.06 1.06l3-3z" />
               </svg>
               <span>EXPLORE OUR FREE TELEGRAM GROUP</span>
             </a>
@@ -584,7 +584,7 @@ export default function CapitalGainsLandingPage() {
               className="inline-flex items-center gap-2.5 telegram-cta text-white text-xs sm:text-sm font-bold px-6 py-3 rounded-xl shadow-sm hover:shadow transition-all cursor-pointer"
             >
               <svg className="w-4 h-4 fill-white" viewBox="0 0 24 24">
-                <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.3-.6.3l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.121l-6.871 4.326-2.962-.924c-.643-.204-.657-.643.136-.953l11.57-4.458c.538-.196 1.006.128.832.96z" />
+                <path fillRule="evenodd" clipRule="evenodd" d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25zm4.28 10.28a.75.75 0 000-1.06l-3-3a.75.75 0 10-1.06 1.06l1.72 1.72H8.25a.75.75 0 000 1.5h5.69l-1.72 1.72a.75.75 0 101.06 1.06l3-3z" />
               </svg>
               <span>JOIN OUR FREE TELEGRAM GROUP</span>
             </a>
@@ -597,7 +597,7 @@ export default function CapitalGainsLandingPage() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <div className="w-12 h-12 bg-white/10 rounded-xl flex items-center justify-center mx-auto mb-3 backdrop-blur-xs">
             <svg className="w-7 h-7 fill-white" viewBox="0 0 24 24">
-              <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.3-.6.3l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.121l-6.871 4.326-2.962-.924c-.643-.204-.657-.643.136-.953l11.57-4.458c.538-.196 1.006.128.832.96z" />
+              <path fillRule="evenodd" clipRule="evenodd" d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25zm4.28 10.28a.75.75 0 000-1.06l-3-3a.75.75 0 10-1.06 1.06l1.72 1.72H8.25a.75.75 0 000 1.5h5.69l-1.72 1.72a.75.75 0 101.06 1.06l3-3z" />
             </svg>
           </div>
 
@@ -626,7 +626,7 @@ export default function CapitalGainsLandingPage() {
               className="inline-flex items-center justify-center gap-2.5 telegram-cta text-white text-sm sm:text-base font-extrabold px-7 sm:px-8 py-3 rounded-xl shadow-lg hover:shadow-xl transition-all active:scale-95 group cursor-pointer"
             >
               <svg className="w-5 h-5 fill-white" viewBox="0 0 24 24">
-                <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.3-.6.3l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.121l-6.871 4.326-2.962-.924c-.643-.204-.657-.643.136-.953l11.57-4.458c.538-.196 1.006.128.832.96z" />
+                <path fillRule="evenodd" clipRule="evenodd" d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25zm4.28 10.28a.75.75 0 000-1.06l-3-3a.75.75 0 10-1.06 1.06l1.72 1.72H8.25a.75.75 0 000 1.5h5.69l-1.72 1.72a.75.75 0 101.06 1.06l3-3z" />
               </svg>
               <span>JOIN OUR TELEGRAM CHANNEL</span>
               <svg
@@ -704,7 +704,7 @@ export default function CapitalGainsLandingPage() {
               className="inline-flex items-center gap-2 telegram-cta text-white text-xs sm:text-sm font-bold px-6 py-2.5 rounded-xl shadow-sm hover:shadow transition-all cursor-pointer"
             >
               <svg className="w-4 h-4 fill-white" viewBox="0 0 24 24">
-                <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.3-.6.3l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.121l-6.871 4.326-2.962-.924c-.643-.204-.657-.643.136-.953l11.57-4.458c.538-.196 1.006.128.832.96z" />
+                <path fillRule="evenodd" clipRule="evenodd" d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25zm4.28 10.28a.75.75 0 000-1.06l-3-3a.75.75 0 10-1.06 1.06l1.72 1.72H8.25a.75.75 0 000 1.5h5.69l-1.72 1.72a.75.75 0 101.06 1.06l3-3z" />
               </svg>
               <span>JOIN TELEGRAM FOR DAILY UPDATES</span>
             </a>
@@ -799,7 +799,7 @@ export default function CapitalGainsLandingPage() {
               className="inline-flex items-center gap-2 telegram-cta text-white text-xs sm:text-sm font-bold px-6 py-2.5 rounded-xl shadow-sm hover:shadow transition-all cursor-pointer"
             >
               <svg className="w-4 h-4 fill-white" viewBox="0 0 24 24">
-                <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.3-.6.3l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.121l-6.871 4.326-2.962-.924c-.643-.204-.657-.643.136-.953l11.57-4.458c.538-.196 1.006.128.832.96z" />
+                <path fillRule="evenodd" clipRule="evenodd" d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25zm4.28 10.28a.75.75 0 000-1.06l-3-3a.75.75 0 10-1.06 1.06l1.72 1.72H8.25a.75.75 0 000 1.5h5.69l-1.72 1.72a.75.75 0 101.06 1.06l3-3z" />
               </svg>
               <span>JOIN OFFICIAL TELEGRAM CHANNEL</span>
             </a>
@@ -853,7 +853,7 @@ export default function CapitalGainsLandingPage() {
               className="inline-flex items-center gap-2 telegram-cta text-white text-xs sm:text-sm font-bold px-6 py-2.5 rounded-xl shadow-2xs hover:shadow-xs transition-all cursor-pointer"
             >
               <svg className="w-4 h-4 fill-white" viewBox="0 0 24 24">
-                <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.3-.6.3l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.121l-6.871 4.326-2.962-.924c-.643-.204-.657-.643.136-.953l11.57-4.458c.538-.196 1.006.128.832.96z" />
+                <path fillRule="evenodd" clipRule="evenodd" d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25zm4.28 10.28a.75.75 0 000-1.06l-3-3a.75.75 0 10-1.06 1.06l1.72 1.72H8.25a.75.75 0 000 1.5h5.69l-1.72 1.72a.75.75 0 101.06 1.06l3-3z" />
               </svg>
               <span>JOIN FREE TELEGRAM GROUP</span>
             </a>
@@ -904,7 +904,7 @@ export default function CapitalGainsLandingPage() {
                 className="inline-flex items-center gap-2 telegram-cta text-white text-xs sm:text-sm font-bold px-3.5 py-2 rounded-lg border border-emerald-500/30 transition-all shadow-2xs cursor-pointer"
               >
                 <svg className="w-4 h-4 fill-white" viewBox="0 0 24 24">
-                  <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.3-.6.3l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.121l-6.871 4.326-2.962-.924c-.643-.204-.657-.643.136-.953l11.57-4.458c.538-.196 1.006.128.832.96z" />
+                  <path fillRule="evenodd" clipRule="evenodd" d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25zm4.28 10.28a.75.75 0 000-1.06l-3-3a.75.75 0 10-1.06 1.06l1.72 1.72H8.25a.75.75 0 000 1.5h5.69l-1.72 1.72a.75.75 0 101.06 1.06l3-3z" />
                 </svg>
                 <span>Join Official Telegram Channel</span>
               </a>
@@ -992,7 +992,7 @@ export default function CapitalGainsLandingPage() {
           className="shrink-0 inline-flex items-center gap-2 telegram-cta text-white active:scale-95 text-xs sm:text-sm font-extrabold px-4 sm:px-6 py-2 rounded-xl shadow-md hover:shadow-lg transition-all cursor-pointer"
         >
           <svg className="w-4 h-4 sm:w-5 sm:h-5 fill-white" viewBox="0 0 24 24">
-            <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.3-.6.3l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.121l-6.871 4.326-2.962-.924c-.643-.204-.657-.643.136-.953l11.57-4.458c.538-.196 1.006.128.832.96z" />
+            <path fillRule="evenodd" clipRule="evenodd" d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25zm4.28 10.28a.75.75 0 000-1.06l-3-3a.75.75 0 10-1.06 1.06l1.72 1.72H8.25a.75.75 0 000 1.5h5.69l-1.72 1.72a.75.75 0 101.06 1.06l3-3z" />
           </svg>
           <span className="whitespace-nowrap">Join Free Telegram Group</span>
         </a>

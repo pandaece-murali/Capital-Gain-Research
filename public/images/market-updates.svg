@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#092C14"/>
+      <stop offset="100%" stop-color="#0E441F"/>
+    </linearGradient>
+    <linearGradient id="area1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22C55E" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#22C55E" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="400" fill="url(#bg1)"/>
+  <g stroke="#166A31" stroke-width="1" opacity="0.4">
+    <line x1="80" y1="80" x2="720" y2="80"/>
+    <line x1="80" y1="150" x2="720" y2="150"/>
+    <line x1="80" y1="220" x2="720" y2="220"/>
+    <line x1="80" y1="290" x2="720" y2="290"/>
+  </g>
+  <path d="M100 280 L190 245 L270 260 L360 190 L450 210 L540 140 L630 155 L700 95 L700 320 L100 320 Z" fill="url(#area1)"/>
+  <path d="M100 280 L190 245 L270 260 L360 190 L450 210 L540 140 L630 155 L700 95" fill="none" stroke="#22C55E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#22C55E">
+    <circle cx="190" cy="245" r="5"/>
+    <circle cx="360" cy="190" r="5"/>
+    <circle cx="540" cy="140" r="5"/>
+    <circle cx="700" cy="95" r="7" fill="#ffffff" stroke="#22C55E" stroke-width="3"/>
+  </g>
+  <g fill="#166A31" stroke="#22C55E" stroke-width="2">
+    <rect x="140" y="235" width="14" height="35" rx="2"/>
+    <rect x="230" y="230" width="14" height="40" rx="2"/>
+    <rect x="320" y="185" width="14" height="45" rx="2"/>
+    <rect x="495" y="140" width="14" height="50" rx="2"/>
+    <rect x="650" y="105" width="14" height="55" rx="2"/>
+  </g>
+  <rect x="90" y="42" width="210" height="34" rx="17" fill="#166A31" stroke="#22C55E" stroke-opacity="0.4"/>
+  <circle cx="112" cy="59" r="5" fill="#22C55E"/>
+  <text x="126" y="64" font-family="sans-serif" font-size="13" font-weight="700" fill="#E7F3E9" letter-spacing="1">INDIAN EQUITY MARKETS</text>
+</svg>
