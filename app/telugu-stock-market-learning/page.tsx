@@ -211,7 +211,7 @@ export default function CapitalGainsLandingPage() {
               onClick={handleTelegramClick}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-[#0E441F] hover:bg-[#166A31] text-white text-xs sm:text-sm font-bold px-4 sm:px-5 py-2 rounded-xl transition-all shadow-sm hover:shadow active:scale-95 cursor-pointer"
+              className="inline-flex items-center gap-2 telegram-cta text-white text-xs sm:text-sm font-bold px-4 sm:px-5 py-2 rounded-xl transition-all shadow-sm hover:shadow active:scale-95 cursor-pointer"
             >
               <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24">
                 <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.3-.6.3l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.121l-6.871 4.326-2.962-.924c-.643-.204-.657-.643.136-.953l11.57-4.458c.538-.196 1.006.128.832.96z" />
@@ -263,7 +263,7 @@ export default function CapitalGainsLandingPage() {
               onClick={handleTelegramClick}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-[#0E441F] hover:bg-[#166A31] text-white text-sm sm:text-base font-bold px-7 py-3 rounded-xl shadow-md hover:shadow-lg hover:-translate-y-0.5 active:translate-y-0 transition-all group cursor-pointer"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 telegram-cta text-white text-sm sm:text-base font-bold px-7 py-3 rounded-xl shadow-md hover:shadow-lg hover:-translate-y-0.5 active:translate-y-0 transition-all group cursor-pointer"
             >
               <svg
                 className="w-5 h-5 fill-white group-hover:scale-110 transition-transform"
@@ -380,7 +380,7 @@ export default function CapitalGainsLandingPage() {
                 onClick={handleTelegramClick}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 bg-[#0E441F] hover:bg-[#166A31] text-white text-xs sm:text-sm font-bold px-5 py-2.5 rounded-xl shadow-sm hover:shadow transition-all cursor-pointer"
+                className="inline-flex items-center gap-2 telegram-cta text-white text-xs sm:text-sm font-bold px-5 py-2.5 rounded-xl shadow-sm hover:shadow transition-all cursor-pointer"
               >
                 <svg className="w-3.5 h-3.5 fill-white" viewBox="0 0 24 24">
                   <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.3-.6.3l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.121l-6.871 4.326-2.962-.924c-.643-.204-.657-.643.136-.953l11.57-4.458c.538-.196 1.006.128.832.96z" />
@@ -467,7 +467,7 @@ export default function CapitalGainsLandingPage() {
               onClick={handleTelegramClick}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2.5 bg-[#0E441F] hover:bg-[#166A31] text-white text-xs sm:text-sm font-bold px-6 py-3 rounded-xl shadow-sm hover:shadow transition-all cursor-pointer"
+              className="inline-flex items-center gap-2.5 telegram-cta text-white text-xs sm:text-sm font-bold px-6 py-3 rounded-xl shadow-sm hover:shadow transition-all cursor-pointer"
             >
               <svg className="w-4 h-4 fill-white" viewBox="0 0 24 24">
                 <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.3-.6.3l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.121l-6.871 4.326-2.962-.924c-.643-.204-.657-.643.136-.953l11.57-4.458c.538-.196 1.006.128.832.96z" />
@@ -523,7 +523,7 @@ export default function CapitalGainsLandingPage() {
               onClick={handleTelegramClick}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2.5 bg-[#0E441F] hover:bg-[#166A31] text-white text-xs sm:text-sm font-bold px-6 py-3 rounded-xl shadow-sm hover:shadow transition-all active:scale-98 cursor-pointer"
+              className="inline-flex items-center gap-2.5 telegram-cta text-white text-xs sm:text-sm font-bold px-6 py-3 rounded-xl shadow-sm hover:shadow transition-all active:scale-98 cursor-pointer"
             >
               <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24">
                 <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.3-.6.3l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.121l-6.871 4.326-2.962-.924c-.643-.204-.657-.643.136-.953l11.57-4.458c.538-.196 1.006.128.832.96z" />
@@ -581,7 +581,7 @@ export default function CapitalGainsLandingPage() {
               onClick={handleTelegramClick}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2.5 bg-[#0E441F] hover:bg-[#166A31] text-white text-xs sm:text-sm font-bold px-6 py-3 rounded-xl shadow-sm hover:shadow transition-all cursor-pointer"
+              className="inline-flex items-center gap-2.5 telegram-cta text-white text-xs sm:text-sm font-bold px-6 py-3 rounded-xl shadow-sm hover:shadow transition-all cursor-pointer"
             >
               <svg className="w-4 h-4 fill-white" viewBox="0 0 24 24">
                 <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.3-.6.3l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.121l-6.871 4.326-2.962-.924c-.643-.204-.657-.643.136-.953l11.57-4.458c.538-.196 1.006.128.832.96z" />
@@ -623,14 +623,14 @@ export default function CapitalGainsLandingPage() {
               onClick={handleTelegramClick}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2.5 bg-white text-[#0E441F] hover:bg-emerald-50 text-sm sm:text-base font-extrabold px-7 sm:px-8 py-3 rounded-xl shadow-lg hover:shadow-xl transition-all active:scale-95 group cursor-pointer"
+              className="inline-flex items-center justify-center gap-2.5 telegram-cta text-white text-sm sm:text-base font-extrabold px-7 sm:px-8 py-3 rounded-xl shadow-lg hover:shadow-xl transition-all active:scale-95 group cursor-pointer"
             >
-              <svg className="w-5 h-5 fill-[#0E441F]" viewBox="0 0 24 24">
+              <svg className="w-5 h-5 fill-white" viewBox="0 0 24 24">
                 <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.3-.6.3l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.121l-6.871 4.326-2.962-.924c-.643-.204-.657-.643.136-.953l11.57-4.458c.538-.196 1.006.128.832.96z" />
               </svg>
               <span>JOIN OUR TELEGRAM CHANNEL</span>
               <svg
-                className="w-4 h-4 text-[#0E441F] group-hover:translate-x-1 transition-transform"
+                className="w-4 h-4 text-white group-hover:translate-x-1 transition-transform"
                 fill="none"
                 stroke="currentColor"
                 viewBox="0 0 24 24"
@@ -701,7 +701,7 @@ export default function CapitalGainsLandingPage() {
               onClick={handleTelegramClick}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-[#0E441F] hover:bg-[#166A31] text-white text-xs sm:text-sm font-bold px-6 py-2.5 rounded-xl shadow-sm hover:shadow transition-all cursor-pointer"
+              className="inline-flex items-center gap-2 telegram-cta text-white text-xs sm:text-sm font-bold px-6 py-2.5 rounded-xl shadow-sm hover:shadow transition-all cursor-pointer"
             >
               <svg className="w-4 h-4 fill-white" viewBox="0 0 24 24">
                 <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.3-.6.3l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.121l-6.871 4.326-2.962-.924c-.643-.204-.657-.643.136-.953l11.57-4.458c.538-.196 1.006.128.832.96z" />
@@ -796,7 +796,7 @@ export default function CapitalGainsLandingPage() {
               onClick={handleTelegramClick}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-[#0E441F] hover:bg-[#166A31] text-white text-xs sm:text-sm font-bold px-6 py-2.5 rounded-xl shadow-sm hover:shadow transition-all cursor-pointer"
+              className="inline-flex items-center gap-2 telegram-cta text-white text-xs sm:text-sm font-bold px-6 py-2.5 rounded-xl shadow-sm hover:shadow transition-all cursor-pointer"
             >
               <svg className="w-4 h-4 fill-white" viewBox="0 0 24 24">
                 <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.3-.6.3l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.121l-6.871 4.326-2.962-.924c-.643-.204-.657-.643.136-.953l11.57-4.458c.538-.196 1.006.128.832.96z" />
@@ -850,7 +850,7 @@ export default function CapitalGainsLandingPage() {
               onClick={handleTelegramClick}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-[#0E441F] hover:bg-[#166A31] text-white text-xs sm:text-sm font-bold px-6 py-2.5 rounded-xl shadow-2xs hover:shadow-xs transition-all cursor-pointer"
+              className="inline-flex items-center gap-2 telegram-cta text-white text-xs sm:text-sm font-bold px-6 py-2.5 rounded-xl shadow-2xs hover:shadow-xs transition-all cursor-pointer"
             >
               <svg className="w-4 h-4 fill-white" viewBox="0 0 24 24">
                 <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.3-.6.3l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.121l-6.871 4.326-2.962-.924c-.643-.204-.657-.643.136-.953l11.57-4.458c.538-.196 1.006.128.832.96z" />
@@ -901,7 +901,7 @@ export default function CapitalGainsLandingPage() {
                 onClick={handleTelegramClick}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 bg-[#166A31] hover:bg-[#0E441F] text-white text-xs sm:text-sm font-bold px-3.5 py-2 rounded-lg border border-emerald-500/30 transition-all shadow-2xs cursor-pointer"
+                className="inline-flex items-center gap-2 telegram-cta text-white text-xs sm:text-sm font-bold px-3.5 py-2 rounded-lg border border-emerald-500/30 transition-all shadow-2xs cursor-pointer"
               >
                 <svg className="w-4 h-4 fill-white" viewBox="0 0 24 24">
                   <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.3-.6.3l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.121l-6.871 4.326-2.962-.924c-.643-.204-.657-.643.136-.953l11.57-4.458c.538-.196 1.006.128.832.96z" />
@@ -989,9 +989,9 @@ export default function CapitalGainsLandingPage() {
           onClick={handleTelegramClick}
           target="_blank"
           rel="noopener noreferrer"
-          className="shrink-0 inline-flex items-center gap-2 bg-white text-[#0E441F] hover:bg-emerald-50 active:scale-95 text-xs sm:text-sm font-extrabold px-4 sm:px-6 py-2 rounded-xl shadow-md hover:shadow-lg transition-all cursor-pointer"
+          className="shrink-0 inline-flex items-center gap-2 telegram-cta text-white active:scale-95 text-xs sm:text-sm font-extrabold px-4 sm:px-6 py-2 rounded-xl shadow-md hover:shadow-lg transition-all cursor-pointer"
         >
-          <svg className="w-4 h-4 sm:w-5 sm:h-5 fill-[#0E441F]" viewBox="0 0 24 24">
+          <svg className="w-4 h-4 sm:w-5 sm:h-5 fill-white" viewBox="0 0 24 24">
             <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.3-.6.3l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.121l-6.871 4.326-2.962-.924c-.643-.204-.657-.643.136-.953l11.57-4.458c.538-.196 1.006.128.832.96z" />
           </svg>
           <span className="whitespace-nowrap">Join Free Telegram Group</span>
