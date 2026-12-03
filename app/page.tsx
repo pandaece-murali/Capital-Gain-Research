@@ -3,7 +3,7 @@
 import React, { useState } from "react";
 
 // Telegram link configuration - fallback safe
-const TELEGRAM_LINK = "https://t.me/+Z-7jqnHA0stmYjNl";
+const TELEGRAM_LINK = "https://t.me/+BEcIgfYGRcVlNGU1";
 
 // Fallback SVG graphic if external images are ever unreachable
 const fallbackSvg =
@@ -216,7 +216,7 @@ export default function CapitalGainsLandingPage() {
               <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24">
                 <path fillRule="evenodd" clipRule="evenodd" d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25zm4.28 10.28a.75.75 0 000-1.06l-3-3a.75.75 0 10-1.06 1.06l1.72 1.72H8.25a.75.75 0 000 1.5h5.69l-1.72 1.72a.75.75 0 101.06 1.06l3-3z" />
               </svg>
-              <span>Join Free Telegram Group</span>
+              <span>Join Our Telegram Channel</span>
             </a>
           </div>
         </div>
@@ -271,7 +271,7 @@ export default function CapitalGainsLandingPage() {
               >
                 <path fillRule="evenodd" clipRule="evenodd" d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25zm4.28 10.28a.75.75 0 000-1.06l-3-3a.75.75 0 10-1.06 1.06l1.72 1.72H8.25a.75.75 0 000 1.5h5.69l-1.72 1.72a.75.75 0 101.06 1.06l3-3z" />
               </svg>
-              <span>JOIN FREE TELEGRAM GROUP</span>
+              <span>Join Our Telegram Channel</span>
               <svg
                 className="w-4 h-4 text-emerald-300 group-hover:translate-x-1 transition-transform"
                 fill="none"
@@ -385,7 +385,7 @@ export default function CapitalGainsLandingPage() {
                 <svg className="w-3.5 h-3.5 fill-white" viewBox="0 0 24 24">
                   <path fillRule="evenodd" clipRule="evenodd" d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25zm4.28 10.28a.75.75 0 000-1.06l-3-3a.75.75 0 10-1.06 1.06l1.72 1.72H8.25a.75.75 0 000 1.5h5.69l-1.72 1.72a.75.75 0 101.06 1.06l3-3z" />
                 </svg>
-                <span>JOIN FREE TELEGRAM GROUP</span>
+                <span>Join Our Telegram Channel</span>
                 <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 5l7 7-7 7" />
                 </svg>
@@ -472,7 +472,7 @@ export default function CapitalGainsLandingPage() {
               <svg className="w-4 h-4 fill-white" viewBox="0 0 24 24">
                 <path fillRule="evenodd" clipRule="evenodd" d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25zm4.28 10.28a.75.75 0 000-1.06l-3-3a.75.75 0 10-1.06 1.06l1.72 1.72H8.25a.75.75 0 000 1.5h5.69l-1.72 1.72a.75.75 0 101.06 1.06l3-3z" />
               </svg>
-              <span>JOIN FREE TELEGRAM GROUP FOR ALL UPDATES</span>
+              <span>Join Our Telegram Channel FOR ALL UPDATES</span>
             </a>
           </div>
         </div>
@@ -528,7 +528,7 @@ export default function CapitalGainsLandingPage() {
               <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24">
                 <path fillRule="evenodd" clipRule="evenodd" d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25zm4.28 10.28a.75.75 0 000-1.06l-3-3a.75.75 0 10-1.06 1.06l1.72 1.72H8.25a.75.75 0 000 1.5h5.69l-1.72 1.72a.75.75 0 101.06 1.06l3-3z" />
               </svg>
-              <span>EXPLORE OUR FREE TELEGRAM GROUP</span>
+              <span>EXPLORE OUR Telegram Channel</span>
             </a>
           </div>
         </div>
@@ -586,7 +586,7 @@ export default function CapitalGainsLandingPage() {
               <svg className="w-4 h-4 fill-white" viewBox="0 0 24 24">
                 <path fillRule="evenodd" clipRule="evenodd" d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25zm4.28 10.28a.75.75 0 000-1.06l-3-3a.75.75 0 10-1.06 1.06l1.72 1.72H8.25a.75.75 0 000 1.5h5.69l-1.72 1.72a.75.75 0 101.06 1.06l3-3z" />
               </svg>
-              <span>JOIN OUR FREE TELEGRAM GROUP</span>
+              <span>Join Our Telegram Channel</span>
             </a>
           </div>
         </div>
@@ -855,7 +855,7 @@ export default function CapitalGainsLandingPage() {
               <svg className="w-4 h-4 fill-white" viewBox="0 0 24 24">
                 <path fillRule="evenodd" clipRule="evenodd" d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25zm4.28 10.28a.75.75 0 000-1.06l-3-3a.75.75 0 10-1.06 1.06l1.72 1.72H8.25a.75.75 0 000 1.5h5.69l-1.72 1.72a.75.75 0 101.06 1.06l3-3z" />
               </svg>
-              <span>JOIN FREE TELEGRAM GROUP</span>
+              <span>Join Our Telegram Channel</span>
             </a>
           </div>
         </div>
@@ -983,7 +983,7 @@ export default function CapitalGainsLandingPage() {
           </div>
         </div>
 
-        {/* Sticky Button: Join Free Telegram Group */}
+        {/* Sticky Button: Join Our Telegram Channel */}
         <a
           href={TELEGRAM_LINK}
           onClick={handleTelegramClick}
@@ -994,7 +994,7 @@ export default function CapitalGainsLandingPage() {
           <svg className="w-4 h-4 sm:w-5 sm:h-5 fill-white" viewBox="0 0 24 24">
             <path fillRule="evenodd" clipRule="evenodd" d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25zm4.28 10.28a.75.75 0 000-1.06l-3-3a.75.75 0 10-1.06 1.06l1.72 1.72H8.25a.75.75 0 000 1.5h5.69l-1.72 1.72a.75.75 0 101.06 1.06l3-3z" />
           </svg>
-          <span className="whitespace-nowrap">Join Free Telegram Group</span>
+          <span className="whitespace-nowrap">Join Our Telegram Channel</span>
         </a>
       </aside>
     </div>
