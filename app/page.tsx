@@ -29,7 +29,9 @@ const previewShots = [
 ];
 
 export default function CapitalGainsLandingPage() {
-  const handleCtaClick = (sourceId: "cta-primary" | "cta-secondary") => {
+  const handleCtaClick = (
+    sourceId: "cta-primary" | "cta-secondary" | "cta-sticky"
+  ) => {
     if (typeof window === "undefined") return;
 
     const win = window as unknown as {
@@ -60,7 +62,7 @@ export default function CapitalGainsLandingPage() {
   };
 
   return (
-    <div className="min-h-screen bg-white text-[#0b2b22] antialiased">
+    <div className="min-h-screen bg-white text-[#0b2b22] antialiased pb-24">
       <main className="max-w-[720px] mx-auto px-5 py-5">
         {/* ===== ONE-SCREEN HERO ===== */}
         <section className="min-h-[100svh] flex flex-col justify-center text-center py-6">
@@ -99,7 +101,7 @@ export default function CapitalGainsLandingPage() {
 
           <a
             id="cta-primary"
-            href={`${TELEGRAM_LINK}?utm_source=meta&utm_medium=paid&utm_campaign=leads_dec&utm_content=hero`}
+            href={TELEGRAM_LINK}
             onClick={() => handleCtaClick("cta-primary")}
             target="_blank"
             rel="noopener noreferrer"
@@ -133,20 +135,22 @@ export default function CapitalGainsLandingPage() {
             Real posts from the channel &mdash; not promises.
           </p>
 
-          <div className="my-6 space-y-4">
+          <div className="my-6 grid grid-cols-2 gap-3 sm:gap-4">
             {previewShots.map((shot, idx) => (
               <img
                 key={idx}
                 src={shot.src}
                 alt={shot.alt}
-                className="w-full max-w-[320px] border border-[#e3ebe8] rounded-[12px] mx-auto block shadow-2xs"
+                className={`w-full border border-[#e3ebe8] rounded-[12px] block shadow-2xs ${
+                  idx === 2 ? "col-span-2 max-w-[calc(50%-0.5rem)] mx-auto" : ""
+                }`}
               />
             ))}
           </div>
 
           <a
             id="cta-secondary"
-            href={`${TELEGRAM_LINK}?utm_source=meta&utm_medium=paid&utm_campaign=leads_dec&utm_content=proof`}
+            href={TELEGRAM_LINK}
             onClick={() => handleCtaClick("cta-secondary")}
             target="_blank"
             rel="noopener noreferrer"
@@ -156,6 +160,22 @@ export default function CapitalGainsLandingPage() {
           </a>
         </section>
       </main>
+
+      {/* ===== STICKY BOTTOM CTA ===== */}
+      <aside className="fixed bottom-0 inset-x-0 z-50 bg-white/95 backdrop-blur-md border-t border-[#d7e3de] py-3 px-4 shadow-[0_-4px_16px_rgba(11,43,34,0.08)]">
+        <div className="max-w-[720px] mx-auto">
+          <a
+            id="cta-sticky"
+            href={TELEGRAM_LINK}
+            onClick={() => handleCtaClick("cta-sticky")}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="block w-full max-w-[420px] mx-auto text-center bg-[#0f6b4f] hover:bg-[#0d5c44] text-white no-underline text-[16px] sm:text-[17px] font-bold py-3.5 px-6 rounded-[12px] shadow-[0_4px_14px_rgba(15,107,79,0.28)] transition-all cursor-pointer"
+          >
+            Join the Channel Free &rarr;
+          </a>
+        </div>
+      </aside>
     </div>
   );
 }
