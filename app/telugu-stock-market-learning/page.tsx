@@ -49,10 +49,21 @@ export default function CapitalGainsLandingPage() {
     <div className="min-h-screen bg-white text-[#0b2b22] antialiased pb-20">
       <main className="max-w-[720px] mx-auto px-4 py-3 sm:py-5">
         {/* ===== COMPACT ABOVE-THE-FOLD HERO ===== */}
-        <section className="flex flex-col justify-center text-center pt-2 pb-5 sm:py-6">
+        <section className="flex flex-col justify-center text-center pt-1 pb-5 sm:py-5">
+          <div className="mb-2">
+            <img
+              src="/Logo.jpeg"
+              alt="Capital Gains Research"
+              className="h-11 w-11 sm:h-12 sm:w-12 rounded-xl object-contain mx-auto border border-[#d7e3de] shadow-2xs"
+            />
+          </div>
+
           <div>
-            <span className="inline-block border border-[#d7e3de] bg-[#f3f8f6] text-[#0f6b4f] text-[11px] font-semibold tracking-[0.04em] uppercase px-3 py-1 rounded-full mb-3">
-              SEBI Registered Research Analyst &bull; Reg. No. INH000030986
+            <span className="inline-flex flex-wrap items-center justify-center gap-1.5 border border-[#0f6b4f]/30 bg-[#f3f8f6] text-[#0b2b22] text-[11px] font-semibold tracking-[0.04em] uppercase px-3 py-1 rounded-full mb-2.5">
+              <span>SEBI Registered Research Analyst &bull; Reg. No.</span>
+              <span className="bg-[#0f6b4f] text-white font-mono font-bold px-2 py-0.5 rounded-full tracking-wider">
+                INH000030986
+              </span>
             </span>
           </div>
 
@@ -67,7 +78,7 @@ export default function CapitalGainsLandingPage() {
             onClick={() => handleCtaClick("cta-primary")}
             target="_blank"
             rel="noopener noreferrer"
-            className="block w-full max-w-[420px] mx-auto bg-[#0f6b4f] hover:bg-[#0d5c44] text-white no-underline text-[16px] sm:text-[18px] font-bold py-3.5 sm:py-4 px-5 rounded-[12px] shadow-[0_6px_18px_rgba(15,107,79,0.28)] hover:shadow-[0_10px_24px_rgba(15,107,79,0.34)] hover:-translate-y-0.5 transition-all duration-150 cursor-pointer"
+            className="block w-full max-w-[420px] mx-auto bg-[#0284c7] hover:bg-[#0369a1] text-white no-underline text-[16px] sm:text-[18px] font-bold py-3.5 sm:py-4 px-5 rounded-[12px] shadow-[0_6px_18px_rgba(2,132,199,0.28)] hover:shadow-[0_10px_24px_rgba(2,132,199,0.36)] hover:-translate-y-0.5 transition-all duration-150 cursor-pointer"
           >
             Join the Channel Free &rarr;
           </a>
@@ -111,7 +122,11 @@ export default function CapitalGainsLandingPage() {
           </p>
           <p className="text-[10px] text-[#8a9893] leading-[1.45] space-y-1">
             Capital Gains Research is a SEBI Registered Research Analyst
-            (Registration No.: INH000030986). The information and research
+            (Registration No.:{" "}
+            <strong className="text-[#0b2b22] font-mono font-bold">
+              INH000030986
+            </strong>
+            ). The information and research
             content shared through this platform are subject to applicable SEBI
             regulations and are intended strictly for informational and
             educational purposes. Market-related information, research and
@@ -135,7 +150,7 @@ export default function CapitalGainsLandingPage() {
             onClick={() => handleCtaClick("cta-sticky")}
             target="_blank"
             rel="noopener noreferrer"
-            className="block w-full max-w-[420px] mx-auto text-center bg-[#0f6b4f] hover:bg-[#0d5c44] text-white no-underline text-[16px] sm:text-[17px] font-bold py-3.5 px-6 rounded-[12px] shadow-[0_4px_14px_rgba(15,107,79,0.28)] transition-all cursor-pointer"
+            className="block w-full max-w-[420px] mx-auto text-center bg-[#0284c7] hover:bg-[#0369a1] text-white no-underline text-[16px] sm:text-[17px] font-bold py-3.5 px-6 rounded-[12px] shadow-[0_4px_14px_rgba(2,132,199,0.28)] transition-all cursor-pointer"
           >
             Join the Channel Free &rarr;
           </a>
