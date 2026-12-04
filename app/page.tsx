@@ -80,7 +80,7 @@ export default function CapitalGainsLandingPage() {
             rel="noopener noreferrer"
             className="block w-full max-w-[420px] mx-auto bg-[#0284c7] hover:bg-[#0369a1] text-white no-underline text-[16px] sm:text-[18px] font-bold py-3.5 sm:py-4 px-5 rounded-[12px] shadow-[0_6px_18px_rgba(2,132,199,0.28)] hover:shadow-[0_10px_24px_rgba(2,132,199,0.36)] hover:-translate-y-0.5 transition-all duration-150 cursor-pointer"
           >
-            Join the Channel Free &rarr;
+            Join Free Telegram Channel &rarr;
           </a>
 
           <p className="text-[12px] text-[#5a6b65] mt-2">
@@ -152,7 +152,7 @@ export default function CapitalGainsLandingPage() {
             rel="noopener noreferrer"
             className="block w-full max-w-[420px] mx-auto text-center bg-[#0284c7] hover:bg-[#0369a1] text-white no-underline text-[16px] sm:text-[17px] font-bold py-3.5 px-6 rounded-[12px] shadow-[0_4px_14px_rgba(2,132,199,0.28)] transition-all cursor-pointer"
           >
-            Join the Channel Free &rarr;
+            Join Free Telegram Channel &rarr;
           </a>
         </div>
       </aside>
