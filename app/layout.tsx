@@ -226,7 +226,7 @@ export default function RootLayout({
   };
 
   return (
-    <html lang="en" className="h-full scroll-smooth">
+    <html lang="en" className="h-full scroll-smooth" suppressHydrationWarning>
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
@@ -246,6 +246,21 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
         />
+      </head>
+      <body
+        className="min-h-full flex flex-col bg-[#F8FAF8] text-[#141A16] antialiased selection:bg-[#0E441F] selection:text-white"
+        suppressHydrationWarning
+      >
+        <noscript>
+          <img
+            height="1"
+            width="1"
+            style={{ display: "none" }}
+            src="https://www.facebook.com/tr?id=1504339398459073&ev=PageView&noscript=1"
+            alt=""
+          />
+        </noscript>
+        {children}
         {/* Meta Pixel Code */}
         <Script id="meta-pixel" strategy="afterInteractive">
           {`
@@ -262,18 +277,6 @@ export default function RootLayout({
           `}
         </Script>
         {/* End Meta Pixel Code */}
-      </head>
-      <body className="min-h-full flex flex-col bg-[#F8FAF8] text-[#141A16] antialiased selection:bg-[#0E441F] selection:text-white">
-        <noscript>
-          <img
-            height="1"
-            width="1"
-            style={{ display: "none" }}
-            src="https://www.facebook.com/tr?id=1504339398459073&ev=PageView&noscript=1"
-            alt=""
-          />
-        </noscript>
-        {children}
       </body>
     </html>
   );
