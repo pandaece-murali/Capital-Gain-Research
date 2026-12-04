@@ -69,7 +69,7 @@ export default function CapitalGainsLandingPage() {
       />
 
       {/* TOP BAR */}
-      <div className="relative z-10 flex items-center justify-center gap-2.5 py-3 px-4 bg-[#c8972a]/12 border-b border-[#c8972a]/25 text-[11px] sm:text-xs font-semibold tracking-[0.05em] text-[#e8b84b] uppercase text-center">
+      <div className="relative z-10 flex items-center justify-center gap-2.5 py-3 px-4 bg-[#c8972a]/12 border-b border-[#c8972a]/25 text-[13px] sm:text-[15px] leading-snug font-semibold tracking-[0.05em] text-white uppercase text-center">
         <span className="w-2 h-2 rounded-full bg-[#e8b84b] animate-pulse shrink-0" />
         <span>
           SEBI Registered Research Analyst &bull;{" "}
@@ -93,7 +93,7 @@ export default function CapitalGainsLandingPage() {
                 />
               </div>
             </div>
-            <div className="absolute -bottom-1.5 -right-2 bg-[#c8972a] text-[#0a1628] text-[11px] font-bold px-2.5 py-0.5 rounded-full tracking-[0.06em] uppercase whitespace-nowrap border-2 border-[#0a1628]">
+            <div className="absolute -bottom-1.5 -right-2 bg-[#c8972a] text-white text-[11px] font-bold px-2.5 py-0.5 rounded-full tracking-[0.06em] uppercase whitespace-nowrap border-2 border-[#0a1628]">
               &#10003; SEBI Reg.
             </div>
           </div>
@@ -108,7 +108,7 @@ export default function CapitalGainsLandingPage() {
             <span className="text-[#e8b84b]">Capital Gains Research</span>
           </h1>
 
-          <p className="text-[14px] sm:text-[15px] text-[#8899bb] leading-[1.5] mb-5">
+          <p className="text-[14px] sm:text-[15px] text-white leading-[1.5] mb-5">
             Daily Market Research &bull; Equity Research &bull; Educational
             Insights
           </p>
@@ -122,7 +122,7 @@ export default function CapitalGainsLandingPage() {
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center gap-2.5 w-full max-w-[440px] mx-auto bg-gradient-to-br from-[#0284c7] to-[#0369a1] hover:from-[#0369a1] hover:to-[#075985] text-white text-[18px] sm:text-[19px] font-extrabold py-5 px-8 rounded-[16px] shadow-[0_10px_34px_rgba(2,132,199,0.4)] hover:-translate-y-0.5 transition-all cursor-pointer"
           >
-            <span>Join Research Community &mdash; Free</span>
+            <span>Join Free Telegram Channel</span>
           </a>
 
           <p className="text-[11px] text-[#8899bb] mt-2.5">
@@ -214,7 +214,7 @@ export default function CapitalGainsLandingPage() {
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center gap-2.5 w-full max-w-[440px] mx-auto bg-gradient-to-br from-[#0284c7] to-[#0369a1] hover:from-[#0369a1] hover:to-[#075985] text-white text-[18px] sm:text-[19px] font-extrabold py-5 px-8 rounded-[16px] shadow-[0_10px_34px_rgba(2,132,199,0.4)] hover:-translate-y-0.5 transition-all cursor-pointer"
           >
-            <span>Join Research Community &mdash; Free</span>
+            <span>Join Free Telegram Channel</span>
           </a>
           <p className="text-[11px] text-[#8899bb] mt-2.5">
             Access research updates and educational content.
@@ -251,7 +251,7 @@ export default function CapitalGainsLandingPage() {
             rel="noopener noreferrer"
             className="block w-full max-w-[440px] mx-auto text-center bg-gradient-to-br from-[#0284c7] to-[#0369a1] hover:from-[#0369a1] hover:to-[#075985] text-white text-[17px] sm:text-[18px] font-extrabold py-4 px-7 rounded-[14px] shadow-[0_8px_24px_rgba(2,132,199,0.4)] transition-all cursor-pointer"
           >
-            Join Research Community &mdash; Free
+            Join Free Telegram Channel
           </a>
         </div>
       </aside>
